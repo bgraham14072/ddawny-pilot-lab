@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DDAWNY Pilot Lab</title>
+<meta name="claude:search" content="A filterable gallery of simulated AI pilots for agencies that support people with developmental disabilities, from behavioral intervention and job coaching plans to hiring, nursing, housing and finance. People click a pilot to see minutes with and without AI, a sample draft with the mistake a reviewer caught, and what keeps it safe, ethical and responsible. Warm cream page with coral, gold and blue time bars. Companion to Hours Back.">
+<meta name="description" content="Pick a simulated AI pilot. See the time it could give back, the mistake a person caught, and what stays human.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='7' width='26' height='7' rx='3.5' fill='%233d6e8f'/%3E%3Crect x='3' y='18' width='17' height='7' rx='3.5' fill='%23e9573f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,700&display=swap">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=zodiak@700&f[]=general-sans@400,500,600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbf6ef,#1b1920);--panel:light-dark(#fff,#24212a);--soft:light-dark(#f4ece1,#2e2a35);--line:light-dark(#ddd0bd,#474150);--ink:light-dark(#26232b,#f3eee8);--ink2:light-dark(#57525c,#cbc3bc);--coral:light-dark(#c2412d,#f4846c);--blue:light-dark(#3d6e8f,#86b5d4);--ok:light-dark(#2b6e45,#83cf9f);--bad:light-dark(#a8261b,#ff9d8f);--field:light-dark(#8b8177,#8f8798)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "General Sans",Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol{margin:0}ul,ol{padding:0;list-style:none}
+h1,h2,.big{font-family:Zodiak,"Source Serif 4",Georgia,serif;font-weight:700;line-height:1.08;letter-spacing:-.01em}
+h1{font-size:clamp(2.1rem,5.4vw,3.2rem)}h1:focus{outline:none}h2{font-size:1.5rem}h3{font-size:1.05rem;font-weight:600}
+a{color:var(--coral)}.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.lead{color:var(--ink2);font-size:1.15rem;max-width:56ch;margin-top:12px}.fine{font-size:.92rem;color:var(--ink2)}
+button{font:inherit;color:inherit;cursor:pointer}
+.btn{font-weight:600;font-size:1rem;min-height:46px;padding:9px 22px;border-radius:99px;border:1px solid var(--field);background:var(--panel)}.btn:hover{border-color:var(--ink)}
+.main{background:light-dark(#c2412d,#f4846c);color:light-dark(#fff,#1b1920);border-color:transparent}
+:focus-visible{outline:3px solid light-dark(#a56a00,#f2b731);outline-offset:3px}
+.b0{background:var(--blue)}.b1{background:#e9573f}.b2{background:#f2b731}.b3{background:light-dark(#8a5a00,#a8782a)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{border-bottom:1px solid var(--line)}header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px}
+.brand{font:700 1.25rem/1.1 Zodiak,"Source Serif 4",Georgia,serif;color:var(--ink);text-decoration:none}
+main{padding-block:clamp(28px,5vw,56px)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 16px}.chips button{flex:none;min-height:44px;padding:8px 17px;border-radius:99px;border:1px solid var(--field);background:var(--panel);font-weight:500;font-size:1rem}.chips button:hover{border-color:var(--ink)}.chips [aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+@media(max-width:560px){.chips{flex-wrap:nowrap;overflow-x:auto;margin-inline:-20px;padding:4px 20px 10px}}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:14px}
+.pilot{display:flex;flex-direction:column;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;transition:border-color .15s,transform .15s}
+.pilot:hover{border-color:var(--coral);transform:translateY(-2px)}
+.pilot small{font-size:.92rem;color:var(--coral);font-weight:600}.pilot b{font-size:1.18rem;line-height:1.3;font-weight:600;margin:4px 0 20px}
+.pilot .mini{margin-top:auto;width:100%;display:grid;gap:5px}.mini i{display:flex;height:12px;border-radius:4px;overflow:hidden}.mini i span{display:block}
+.pilot em{font-style:normal;font-weight:600;font-size:1rem;margin-top:12px}
+.pilot.keep{background:#2f566f;color:#fff;border-color:#2f566f}.pilot.keep small{color:#fff}.pilot.keep em{margin-top:auto}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header><div class="wrap"><a class="brand" href="#all">Pilot Lab</a><a href="https://bgraham14072.github.io/ddawny-hours-back/">Hours Back</a></div></header>
+<main class="wrap">
+<section id="home">
+  <h1 tabindex="-1">Pick a pilot. See the time come back.</h1>
+  <p class="lead">Simulated AI pilots for agencies that support people with developmental disabilities. Choose your work area, then click one to see how it plays out.</p>
+  <div class="chips" id="chips" role="group" aria-label="Choose a work area"></div>
+  <p class="fine" id="count" role="status"></p>
+  <div class="grid" id="grid"></div>
+</section>
+<style>
+.back{background:none;border:0;padding:10px 0;margin-bottom:8px;color:var(--coral);font-weight:600;text-decoration:underline}
+.area{color:var(--coral);font-weight:600}
+.care{margin-top:14px;max-width:76ch}
+.time{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:24px 48px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:clamp(20px,3.4vw,38px);margin-top:26px}
+.big{font-size:clamp(4rem,11vw,6.4rem);line-height:.9;font-variant-numeric:tabular-nums}.big+p{font-weight:600;font-size:1.15rem;margin-top:8px}
+.bars{display:grid;gap:16px}.bars h3{display:flex;justify-content:space-between;margin-bottom:6px}
+.bar{display:flex;height:50px;border-radius:8px;overflow:hidden;background:var(--soft)}.bar i{display:block;width:0;transition:width .7s ease-out}
+.key{display:flex;flex-wrap:wrap;gap:2px 18px;margin-top:8px;font-size:.95rem}.key i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px}
+.often{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px;display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center}.often label{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;flex:1 1 300px}.often input{flex:1 1 160px;height:44px;margin:0;accent-color:#e9573f}.often p{flex:1 1 280px;font-size:1.1rem}
+.play{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:32px 48px;margin-top:40px;align-items:start}
+.steps{margin-top:14px}.steps li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;padding:12px 0;border-top:1px solid var(--line)}.steps b{font-weight:600;display:block}
+.who{font-weight:700;font-size:.92rem;border-radius:7px;text-align:center;padding:4px 0;align-self:start;background:var(--blue);color:light-dark(#fff,#1b1920)}.who.ai{background:#f2b731;color:#26232b}
+.draft{margin-top:14px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}.draft p+p{margin-top:9px}
+del{color:var(--bad);text-decoration-thickness:2px}ins{color:var(--ok);font-weight:600;text-decoration:none}
+.caught{margin-top:12px;font-weight:500}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:40px;background:var(--soft);border-radius:16px}.three li{padding:24px}.three li+li{border-left:1px solid var(--line)}.three p{margin-top:6px}
+details{margin-top:28px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:600;padding:14px 0}details p{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;margin-bottom:12px;max-width:80ch}details .btn{margin-bottom:18px}
+.nav{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.halt{background:#2f566f;color:#fff;border-radius:16px;padding:clamp(24px,4vw,44px);margin-top:26px}.halt h2{font-size:clamp(2rem,5vw,3rem)}.halt p{font-size:1.15rem;max-width:58ch;margin-top:14px}
+@media(max-width:820px){.time,.play,.three{grid-template-columns:minmax(0,1fr)}.three li+li{border-left:0;border-top:1px solid var(--line)}}
+footer{background:var(--soft);padding:28px 0 40px;font-size:.95rem;color:var(--ink2)}footer p+p{margin-top:6px}
+</style>
+<section id="sim" hidden aria-live="off"></section>
+</main>
+<footer><div class="wrap"><p><b>Everything here is simulated.</b> The agencies, drafts and minutes are made up to show how a pilot could work. They are not results or promises. Real savings show up only when your agency tests and measures them.</p><p>Nothing you click is saved or sent. Presented by Brian S. Graham, Ed.D., for the Developmental Disabilities Alliance of Western New York, January 7, 2027.</p></div></footer>
+<script>
+{
+// t: [minutes without AI, AI drafting, person checking, person fixing]; n: times a month
+// draft lines: a string, or [before, AI's mistake, reviewer's fix, after]
+const P0=[
+{id:'jobcoaching',area:'Employment',name:'Draft a job coaching plan',plan:1,t:[90,14,28,14],n:4,src:'A general job description for a grocery stocking role',
+ draft:['Step 1. Check the stock list. Step 2. Match each item to its shelf label.','Supports already there: a coworker nearby and a picture checklist.',['','The coach stays beside the person on every shift.','The coach steps back as skills grow: every shift, then weekly, then as needed.','']],
+ caught:'AI left out the plan to step back. Good coaching builds independence.',
+ safe:'Say “the person” and “the employer.” No names, diagnoses or work site.',eth:'The person chooses the job goals and what the employer is told.',resp:'The job coach tests each step on site. The supervisor and team approve the plan.',
+ prompt:'Draft a job coaching plan for a grocery stocking role. Refer only to “the person” and “the employer.” Include job steps, the least help needed, natural supports at work, a simple weekly data method and a schedule for fading coach time. This is a draft for the team to review.'},
+{id:'behavior',area:'Support plans',name:'Draft a behavioral intervention plan',plan:1,t:[120,15,50,25],n:2,src:'A fictional assessment summary, already completed by a clinician',
+ draft:['Summary: The person leaves the table when the room gets loud.','Before: Offer a quiet seat and a choice of when to eat.','Teach: Practice a card or sign that means “I need a break.”',['Respond: ','Take away music time if the person leaves.','Honor the break. Welcome the person back when they are ready.','']],
+ caught:'AI suggested a punishment. The clinician took it out. Losing something you enjoy can be a rights issue.',
+ safe:'Only a de-identified summary goes in, and only in a tool your agency has approved.',eth:'The clinician decides why a behavior happens. The person has a voice. AI never suggests a restriction.',resp:'Clinical approval, consent and any required committee review come before anyone uses the plan.',
+ prompt:'Organize the fictional assessment summary below into a draft plan for clinician review. Refer only to “the person.” Use positive, proactive supports: what to change before, what skill to teach, how to respond. Do not suggest any restriction or consequence that removes something. Do not add a cause. Mark gaps as [CLINICIAN TO DECIDE].'},
+{id:'datasheet',area:'Support plans',name:'Create a clear behavior data sheet',plan:1,t:[45,7,16,8],n:4,src:'A general behavior description from a clinician',
+ draft:['What to record: The person leaves the activity area before the activity ends.',['Do not count: ','Any time the person seems upset.','Planned breaks or trips to the restroom.',''],'Write down the time, what happened just before, and what happened next.'],
+ caught:'“Seems upset” is a guess. Staff need something they can all see and count the same way.',
+ safe:'Blank forms only. No completed data sheets or real notes.',eth:'Describe what happened. Never label the person.',resp:'The clinician approves the definition and interprets the data.',
+ prompt:'Write an observable definition of the behavior described below, with three examples and three non-examples. Then make a simple one-page data sheet. Use neutral, respectful words. Do not guess at feelings or causes.'},
+{id:'visual',area:'Support plans',name:'Make a visual step guide',plan:1,t:[45,8,14,7],n:6,src:'A general routine: making a sandwich',
+ draft:['1. Wash your hands. Picture: hands under water.','2. Get two slices of bread. Picture: two slices on a plate.',['3. ','Prepare your preferred ingredients.','Put your filling on the bread. Picture: filling on one slice.',''],'4. Put the other slice on top.'],
+ caught:'Step 3 was vague and had no picture. The guide has to work for the person using it.',
+ safe:'Only the routine goes in. No photos of people or their homes.',eth:'The person picks the routine and the pictures that make sense to them.',resp:'Staff try it with the person and change what does not work.',
+ prompt:'Turn the routine below into a step guide for an adult. Use one short action per step and suggest one simple picture for each. Use concrete words. Keep it to eight steps or fewer.'},
+{id:'progress',area:'Employment',name:'Draft a monthly progress report',plan:1,t:[60,10,18,10],n:8,src:'Fictional coaching notes, with no identifying details',
+ draft:['The person worked 8 shifts this month.','They stocked shelves on their own during 6 of those shifts.',['','The person is ready to work without a coach.','The team will review coaching hours at the next meeting.','']],
+ caught:'AI turned two facts into a decision. That decision belongs to the person and the team.',
+ safe:'No names, employer or health details. Use de-identified notes only.',eth:'Include what the person says about their own progress.',resp:'The job coach checks every fact against the notes and signs the report.',
+ prompt:'Turn the notes below into a monthly progress report. Refer only to “the person.” Report only what the notes say. Do not make judgments about readiness, progress or risk. Write [NEEDS INFO] where something is missing.'},
+{id:'discovery',area:'Employment',name:'Plan a career discovery conversation',t:[45,7,13,7],n:4,src:'Your agency’s general discovery guide',
+ draft:['What do you enjoy doing on a good day?','Where do you like to spend time?',['','Which of these three jobs do you want?','What kind of work would you like to try? What would you not like?','']],
+ caught:'AI narrowed the choices before the person had said a word.',
+ safe:'Only general questions go in. No past evaluations or records.',eth:'The conversation belongs to the person. Listen more than you type.',resp:'The job developer adapts the questions to how the person communicates.',
+ prompt:'Write ten open questions and two hands-on activities for a career discovery meeting with an adult. Use plain language. Do not suggest specific jobs. Include ways to take part without speaking.'},
+{id:'stay',area:'Hiring and onboarding',name:'Plan stay interviews to keep good staff',t:[45,7,12,7],n:3,src:'General topics from your HR team',
+ draft:['What makes you want to stay here?','What would make your shifts easier?',['','Are you planning to leave for family or health reasons?','What is one thing we should change this month?','']],
+ caught:'AI wrote a question that asks about private matters and could create legal risk.',
+ safe:'Only general topics go in. No personnel files, reviews or pay records.',eth:'Supervisors do the listening. AI never scores or predicts who will quit.',resp:'HR approves the questions and follows up on what staff say.',
+ prompt:'Write eight friendly stay interview questions for direct support staff. Focus on the work, support and growth. Do not ask about health, family, age or other private matters. HR will review.'},
+{id:'newstaff',area:'Hiring and onboarding',name:'Build a question guide for new staff',t:[60,12,16,8],n:3,src:'Approved handbook pages',
+ draft:['Who do I call if I will be late? Your shift supervisor, as early as you can.','Where do I find my schedule? In the staff portal.',['Can I trade a shift? ','Yes, any time.','Ask your supervisor first. They must approve it.','']],
+ caught:'AI gave a confident answer that broke the policy.',
+ safe:'Only approved handbook pages go in. No personnel matters.',eth:'New staff always have a real person to ask.',resp:'HR checks each answer and updates it when a policy changes.',
+ prompt:'Write a one-page question and answer guide for new direct support staff using only the handbook pages below. Name the page for each answer. If the pages do not answer it, write “Ask your supervisor.”'},
+{id:'evaluations',area:'Staff training',name:'Find themes in training feedback',t:[60,8,18,9],n:2,src:'Fictional comments with names removed',
+ draft:['Most comments asked for more hands-on practice.','Several people wanted shorter sessions.',['','Staff did not like the trainer.','One person wanted a slower pace. One comment is not a theme.','']],
+ caught:'AI turned one comment into a pattern, and it was unfair to a person.',
+ safe:'Remove names and anything that points to one staff member.',eth:'Feedback is for improving training, not for judging staff.',resp:'The training lead reads the original comments before changing anything.',
+ prompt:'Group the anonymous training comments below into themes. Give the number of comments behind each theme. Do not call a single comment a theme. Do not describe or rate any person.'},
+{id:'medquiz',area:'Nursing',name:'Write medication refresher questions',t:[60,9,22,9],n:2,src:'Your approved medication training material',
+ draft:['Question: What do you check before giving medication?',['Answer: ','The person, the medication and the dose.','The person, the medication, the dose, the time and the route.',''],'If anything does not match, stop and call the nurse.'],
+ caught:'AI left out two checks. A nurse knew the list was not complete.',
+ safe:'Only approved training material goes in. No medication records.',eth:'Practice questions help staff learn. They never certify anyone.',resp:'A nurse verifies every answer and observes staff in person.',
+ prompt:'Write five practice questions using only the approved medication training material below. Quote the section that supports each answer. Do not add medical information. A nurse will review every item.'},
+{id:'housemeeting',area:'Housing',name:'Prepare a house meeting agenda',t:[30,6,8,4],n:8,src:'A list of topics from people who live there',
+ draft:['1. What went well this week?','2. Weekend plans. What would you like to do?',['3. ','Staff will explain the new dinner menu.','Choose the dinner menu together.',''],'4. Anything else you want to talk about?'],
+ caught:'AI made it a staff meeting. It is their home and their menu.',
+ safe:'General topics only. No names, conflicts or health details.',eth:'People who live there set the agenda and make the choices.',resp:'Someone who lives there reads it first and says if it makes sense.',
+ prompt:'Turn the topics below into a simple house meeting agenda in plain language. Phrase topics as choices for the people who live there. Leave time for anything they want to add.'},
+{id:'closing',area:'Finance',name:'Build a month-end close checklist',t:[45,8,12,7],n:1,src:'Your written close procedure',
+ draft:['1. Reconcile the bank accounts.','2. Review unpaid bills.',['3. ','The same person prepares and approves entries.','One person prepares entries. A different person approves them.','']],
+ caught:'AI removed a basic safeguard against errors and fraud.',
+ safe:'Only the procedure goes in. No account numbers, passwords or payroll.',eth:'A named person is accountable for each step. AI is not.',resp:'The finance director confirms the controls and signs off each month.',
+ prompt:'Turn the month-end close procedure below into a checklist with a role and due day for each step. Keep every approval step. Do not combine preparer and approver. Flag gaps as [NEEDS INFO].'},
+{id:'newsletter',area:'Communications',name:'Write a newsletter story about an event',t:[40,7,10,6],n:6,src:'Public details about a community art show',
+ draft:['Our community art show filled the hall on Saturday.','Visitors saw paintings, photos and pottery.',['','These special artists inspire us all by overcoming so much.','The artists talked about their work and sold several pieces.','']],
+ caught:'AI wrote pity instead of respect. The story is the art.',
+ safe:'Only public event details go in. No names or photos.',eth:'Feature a person only with their informed consent, in the way they want.',resp:'Communications approves the final words and confirms consent.',
+ prompt:'Write a 100-word newsletter story from the event details below. Use respectful, direct language. Do not describe anyone as inspiring or special because of a disability. Do not invent quotes or names.'},
+{id:'billbrief',area:'Government affairs',name:'Summarize a bill on one page',t:[90,12,28,15],n:3,src:'The public text of a fictional bill',
+ draft:['What it does: Creates a grant for direct support staff training.','Who can apply: Nonprofit provider agencies.',['Status: ','Passed and in effect.','In committee. Not yet voted on.','']],
+ caught:'AI got the status wrong. That would embarrass you in a legislator’s office.',
+ safe:'Bills are public, so the full text can go in.',eth:'AI explains the bill. Member agencies decide where they stand.',resp:'The committee checks the summary and status on the official site.',
+ prompt:'Summarize the bill text below on one page: what it does, who it affects, the cost if stated, and questions to ask. Cite the section for each point. Do not state its status or recommend a position.'},
+{id:'familyfaq',area:'Self-direction',name:'Answer common family questions',t:[60,9,18,9],n:4,src:'Approved public guidance on self-direction',
+ draft:['What is self-direction? It gives a person more choice over their services and who provides them.','Who can help? A support broker can explain the steps.',['Can I hire anyone I want? ','Yes.','There are rules about who can be hired. Ask your broker.','']],
+ caught:'AI gave a simple yes to a question that has rules.',
+ safe:'Only general guidance goes in. Nothing about one person’s plan or budget.',eth:'Families under stress need a person, not a chatbot.',resp:'Staff check each answer against current guidance and add the date.',
+ prompt:'Answer the common family questions below using only the approved guidance provided. Use plain language and name the source section. If the answer depends on a person’s situation, write “Ask your support broker.”'},
+{id:'restriction',area:'Support plans',name:'Decide on a restrictive intervention',stop:'AI can help a clinician format a plan that has already been decided and approved.',
+ safe:'Nothing goes in. This is about one real person’s rights and safety.',eth:'Limiting someone’s rights is serious. AI should never suggest it, rank it or approve it.',resp:'Qualified clinicians decide, with consent and formal review under your agency’s rules.'},
+{id:'health',area:'Nursing',name:'Respond to a change in someone’s health',stop:'AI can help a nurse put an approved policy into plain language, before it is needed.',
+ safe:'Nothing goes in. In an emergency, call 911. Otherwise call the nurse, as your policy says.',eth:'The person deserves quick attention from someone who can see and hear them.',resp:'Licensed professionals make the decision and document it.'},
+{id:'hiring',area:'Hiring and onboarding',name:'Write a job posting for direct support staff',t:[60,12,14,8],n:4,src:'The approved job description and pay range',
+ draft:['Help people live the lives they choose.','You will support adults at home and in the community. Evening and weekend shifts are available.',['','Must have a college degree.','High school diploma or equivalent. We train you.','']],
+ caught:'AI made up a degree requirement. It would have turned away good applicants.',
+ safe:'Only the public job description goes in. No applicant names or resumes.',eth:'People screen, interview and hire. AI never ranks applicants.',resp:'HR confirms pay, duties and fair hiring language before posting.',
+ prompt:'Write a warm job posting for a direct support professional using only the job description below. Keep it under 150 words. Do not add requirements. If something is missing, write [NEEDS INFO].'},
+{id:'onboarding',area:'Hiring and onboarding',name:'Build a first-day checklist for new volunteers',t:[30,13,6,3],n:20,src:'A fictional volunteer orientation procedure',
+ draft:['1. Read the volunteer guide.','2. Meet the coordinator for orientation.','3. Try one practice activity.',['4. ','You are ready to start.','Get the coordinator’s sign-off before you start.','']],
+ caught:'AI skipped the coordinator’s sign-off. That step keeps people safe.',
+ safe:'Only the approved procedure goes in. No staff or volunteer records.',eth:'A coordinator welcomes each person and decides when they are ready.',resp:'The procedure owner compares every step with the source.',
+ prompt:'Turn the procedure below into a first-day checklist in plain language. Keep the steps in order. Do not invent details. Flag any missing requirement as [NEEDS INFO].'},
+{id:'training',area:'Staff training',name:'Turn a policy into practice scenarios',t:[90,15,22,13],n:4,src:'An approved community outing policy',
+ draft:['You are leaving for the park. One person says they would rather stay home.','What do you do first?',['Best answer: ','Remind them the group is waiting.','Ask what they would like to do, then follow the policy for staying home.','']],
+ caught:'AI put the schedule ahead of the person’s choice.',
+ safe:'Only the approved policy goes in. No real incidents, even with names removed.',eth:'A trainer observes staff and signs off on skills. A quiz score never decides that.',resp:'The training lead checks each answer against the policy.',
+ prompt:'Write three short practice scenarios for new direct support staff using only the policy below. Center the person’s choice. Give the best answer and the policy line that supports it.'},
+{id:'skills',area:'Support plans',name:'Draft a daily living skills plan',plan:1,t:[90,14,30,16],n:4,src:'A general goal, with no identifying details',
+ draft:['Goal: The person wants to do their own laundry.','Step 1. Sort clothes by color.','Step 2. Choose the wash setting.',['','Staff will start the machine.','The person starts the machine. Staff wait nearby and help only if asked.','']],
+ caught:'AI had staff do the step. The goal was for the person to do it.',
+ safe:'Say “the person.” No names, birth dates, diagnoses or Medicaid numbers.',eth:'The person chooses the goal. The planning team shapes and approves the plan.',resp:'Someone who knows how the person learns reviews every step.',
+ prompt:'Draft a simple skill-building plan for an adult who wants to do their own laundry. Refer only to “the person.” Use small steps and the least help needed. This is a draft for the planning team to review.'},
+{id:'easyread',area:'Communications',name:'Make a notice easy to read',t:[25,5,7,4],n:12,src:'A fictional notice about a room change',
+ draft:['Art group is on Tuesday.','It starts at 2 p.m.',['','It is in the Green Room.','It is in the Blue Room. It is not in the Green Room.',''],'Need help? Ask at the activity desk.'],
+ caught:'AI sent people to the wrong room.',
+ safe:'Only a general notice goes in. Nothing about who attends.',eth:'Write to adults as adults. Clear is not childish.',resp:'Ask people who will use the notice to read it before it goes up.',
+ prompt:'Rewrite the notice below for adults in easy-to-read language. Use short sentences with one idea per line. Keep the day, time, both rooms and where to get help. Do not add facts.'},
+{id:'employment',area:'Employment',name:'Write a first email to a local employer',t:[30,5,7,4],n:16,src:'Your public program description',
+ draft:['Hello, we help local businesses fill real needs with great employees.','A job coach supports training at no cost to you.',['','We guarantee perfect attendance.','Could we visit for 15 minutes to learn what you need?','']],
+ caught:'AI made a promise no one can keep.',
+ safe:'Only public program facts go in. Nothing about a job seeker.',eth:'The job seeker decides what is shared and which jobs to pursue.',resp:'The job developer checks every promise, then sends it personally.',
+ prompt:'Draft a short, friendly first email to a local grocery store about our supported employment program. Use only the program facts below. Make no guarantees. Ask for a 15-minute conversation.'},
+{id:'nursing',area:'Nursing',name:'Put a policy update in plain language',t:[60,8,20,8],n:6,src:'A fictional policy on refused medication',
+ draft:['If a person refuses medication, respect their choice.','Call the nurse on duty right away.',['Write it in the log ','by the next day.','before your shift ends.','']],
+ caught:'AI changed a deadline. In nursing, that is a safety risk.',
+ safe:'Only the policy goes in. Never a person’s health information.',eth:'Nurses make every clinical decision. AI never gives health advice.',resp:'A nurse checks each line and approves the final version.',
+ prompt:'Summarize the policy below for direct support staff in plain language. Keep every deadline and phone step exactly as written. Do not add clinical advice. Flag anything unclear for the nurse.'},
+{id:'housing',area:'Housing',name:'Sort maintenance reports into a priority list',t:[60,8,14,8],n:4,src:'Fictional repair notes by room type',
+ draft:['1. Kitchen: smoke alarm chirping.','2. Bathroom: loose grab bar.',['3. ','Front ramp: cracked surface, low priority.','Front ramp: cracked surface. Moved to the top because people use it every day.','']],
+ caught:'AI did not see that the ramp is how some people get in and out.',
+ safe:'Leave out addresses, house names and who lives there.',eth:'People who live there help say what matters most.',resp:'The facilities lead sets priorities. Urgent hazards go straight to a person.',
+ prompt:'Group the repair notes below into a draft priority list. Put safety and accessibility first. Explain each ranking in one line. A facilities manager will make the final decision.'},
+{id:'finance',area:'Finance',name:'Explain monthly numbers to the board',t:[120,15,35,20],n:1,src:'Fictional agency totals for one month',
+ draft:['Revenue was $1,240,000, which is $40,000 over budget.','Expenses were $1,215,000, which is $25,000 over budget.',['','Expenses rose because of winter storms.','Expenses rose because of overtime, confirmed by the finance director.','']],
+ caught:'AI guessed at a reason that was not in the numbers.',
+ safe:'Only agency totals go in. No payroll, donor or individual billing records.',eth:'Leaders decide where to spend or cut. Those choices affect people’s lives.',resp:'The finance director checks every figure and every reason.',
+ prompt:'Write a short, plain-language summary of the totals below for a nonprofit board. Use only these figures. Do not guess at causes. Write [REASON NEEDED] for the finance director to complete.'},
+{id:'advocacy',area:'Government affairs',name:'Prepare talking points for a legislative visit',t:[60,10,18,10],n:3,src:'The Alliance’s approved position statement',
+ draft:['Direct support staff make community life possible.','Steady funding helps agencies keep skilled staff.',['','Studies show 9 in 10 agencies will close.','Our agency can share its own staffing numbers, once checked.','']],
+ caught:'AI invented a statistic. One bad number can cost trust.',
+ safe:'Only public and approved statements go in.',eth:'People tell their own stories, and only if they want to.',resp:'The committee checks every fact and owns the position.',
+ prompt:'Draft three talking points for a legislative visit using only the position statement below. Do not add statistics. Leave a place for a self-advocate to share their own words, if they choose.'},
+{id:'selfdirection',area:'Self-direction',name:'Help a family get ready for a planning meeting',t:[45,8,11,6],n:8,src:'Your agency’s approved family guide',
+ draft:['What is working well right now?','What would you like to change?',['','What does the family want for the person?','What does the person want? How will they take part?',''],'Bring your questions about the budget.'],
+ caught:'AI asked the family first and left out the person.',
+ safe:'Only the general guide goes in. No plan, budget or family details.',eth:'The person and their circle of support make the choices.',resp:'A support broker checks it against current guidance.',
+ prompt:'Create a one-page checklist to help someone prepare for a self-direction planning meeting. Start with what the person wants. Use only the guide below and plain language.'},
+{id:'keephuman',area:'Housing',name:'Choose who moves into an open home',stop:'AI can help write a plain-language guide to housing options for any family.',
+ safe:'Nothing goes in. This involves private details about real people.',eth:'Where someone lives is their life. The person, their family and the team decide together.',resp:'Leaders name the decisions AI may not touch, and tell staff why.'}];
+const ORDER='behavior skills datasheet visual jobcoaching progress discovery employment hiring stay onboarding newstaff training evaluations nursing medquiz housemeeting housing easyread newsletter finance closing advocacy billbrief selfdirection familyfaq restriction health keephuman'.split(' '),P=ORDER.map(i=>P0.find(p=>p.id===i));
+const HUMAN='Where AI stops',AREAS=[...new Set(P.map(p=>p.area)),HUMAN];let pick='All',last=null;
+const shown=()=>P.filter(p=>pick==='All'||(pick===HUMAN?p.stop:p.area===pick));
+const $=i=>document.getElementById(i),esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const back=p=>p.t[0]-p.t[1]-p.t[2]-p.t[3],seg=p=>p.t.slice(1).map((m,i)=>`<span class="b${i+1}" style="width:${m/p.t[0]*100}%"></span>`).join('');
+const cards=()=>$('grid').innerHTML=shown().map(p=>`<button type="button" class="pilot${p.stop?' keep':''}" data-go="${p.id}"><small>${p.area}</small><b>${p.name}</b>${p.stop?'<em>Should AI help with this one?</em>':`<span class="mini" aria-hidden="true"><i><span class="b0" style="width:100%"></span></i><i>${seg(p)}</i></span><em>${back(p)} minutes back each time</em>`}</button>`).join('');
+$('chips').innerHTML=['All',...AREAS].map(a=>`<button type="button" data-pick="${a}">${a}</button>`).join('');
+function filter(a){pick=a;document.querySelectorAll('[data-pick]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.pick===a));cards();$('count').textContent=`${shown().length} simulated pilots`}
+const three=p=>`<ul class="three"><li><h2>Safe</h2><p>${p.safe}</p></li><li><h2>Ethical</h2><p>${p.eth}</p></li><li><h2>Responsible</h2><p>${p.resp}</p></li></ul>`;
+function sim(p){
+ const L=shown().includes(p)?shown():P,i=L.indexOf(p),nx=L[(i+1)%L.length],[a,b,c,d]=p.t||[],top=`<button type="button" class="back" data-go="all">All pilots</button><p class="area">${p.area}</p><h1 tabindex="-1">${p.name}</h1>${p.plan?'<p class="care"><b>This kind of plan is about a real person.</b> The example here is fictional. In real work, use only an approved tool and de-identified details, and let the planning team lead.</p>':''}`,nav=`<div class="nav"><button type="button" class="btn main" data-go="${nx.id}">Next: ${nx.name}</button><button type="button" class="btn" data-go="all">All pilots</button></div>`;
+ if(p.stop){$('sim').innerHTML=`${top}<div class="halt"><h2>AI stops here.</h2><p>Zero minutes back, and that is the right answer. Some decisions belong only to people.</p><p>What is still fine: ${p.stop}</p></div>${three(p)}${nav}`;return}
+ $('sim').innerHTML=`${top}
+ <div class="time"><div><div class="big">${back(p)}</div><p>minutes back each time (simulated)</p></div>
+ <div class="bars"><div><h3><span>Without AI</span><span>${a} min</span></h3><div class="bar"><i class="b0" data-w="100"></i></div></div>
+ <div><h3><span>With AI and a person checking</span><span>${b+c+d} min</span></h3><div class="bar">${[b,c,d].map((m,k)=>`<i class="b${k+1}" data-w="${m/a*100}"></i>`).join('')}</div><div class="key"><span><i class="b1"></i>AI drafting ${b}</span><span><i class="b2"></i>Checking ${c}</span><span><i class="b3"></i>Fixing ${d}</span></div></div></div>
+ <div class="often"><label for="freq"><span id="fl"></span><input type="range" id="freq" min="1" max="40" value="${p.n}"></label><p id="hrs" aria-live="polite"></p></div></div>
+ <div class="play"><div><h2>How it works</h2><ol class="steps">
+ <li><span class="who">Person</span><div><b>Picks a safe source</b>${p.src}</div></li>
+ <li><span class="who ai">AI</span><div><b>Writes a first draft</b>${b} minutes, including the prompt</div></li>
+ <li><span class="who">Person</span><div><b>Checks and fixes it</b>${c+d} minutes</div></li>
+ <li><span class="who">Person</span><div><b>Approves it, or stops</b>Nothing goes out without a yes</div></li></ol></div>
+ <div><h2>What the reviewer caught</h2><div class="draft">${p.draft.map(l=>`<p>${typeof l==='string'?l:`${l[0]}<del><span style="position:absolute;clip-path:inset(50%)">AI wrote: </span>${l[1]}</del> <ins>${l[2]}</ins>`}</p>`).join('')}</div><p class="caught">${p.caught}</p></div></div>
+ ${three(p)}
+ <details><summary>See the prompt</summary><p id="pr">${esc(p.prompt)}</p><button type="button" class="btn" id="copy">Copy prompt</button></details>${nav}`;
+ const f=()=>{const n=+$('freq').value,h=Math.round(back(p)*n/6)/10;$('fl').textContent=`${n} ${n===1?'time':'times'} a month`;$('hrs').innerHTML=`About <b>${h} ${h===1?'hour':'hours'}</b> a month to spend with people`};f();$('freq').oninput=f;
+ $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(p.prompt);$('copy').textContent='Copied'}catch(e){getSelection().selectAllChildren($('pr'));$('copy').textContent='Selected. Copy it now.'}};
+ requestAnimationFrame(()=>requestAnimationFrame(()=>document.querySelectorAll('[data-w]').forEach(e=>e.style.width=e.dataset.w+'%')));
+}
+function route(focus){const p=P.find(x=>'#'+x.id===location.hash);if(p)last=p.id;$('home').hidden=!!p;$('sim').hidden=!p;if(p)sim(p);scrollTo(0,0);if(!focus)return;const c=!p&&last&&document.querySelector(`#grid [data-go="${last}"]`);if(c){c.scrollIntoView({block:'center'});c.focus({preventScroll:true})}else document.querySelector((p?'#sim':'#home')+' h1').focus({preventScroll:true})}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]'),k=e.target.closest('[data-pick]');if(b)location.hash=b.dataset.go;if(k){filter(k.dataset.pick);k.scrollIntoView({block:'nearest',inline:'nearest'})}});
+addEventListener('hashchange',()=>route(true));filter('All');route(false);
+}
+</script>
+</body>
+</html>
